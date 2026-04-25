@@ -1,2 +1,2 @@
-# SQL-Project
-By using the layoff data I transformed it in SQL Server to make it more usable for analysis.
+# Global Layoffs Analysis: Trends in Workforce Reductions
+Cleaned and analyzed global layoff data using SQL to identify patterns in workforce reductions across industries and regions. Built queries using joins, aggregations, and window functions to track trends over time, rank companies by layoffs, and calculate rolling totals. This project highlights my ability to derive actionable insights from real-world data.
